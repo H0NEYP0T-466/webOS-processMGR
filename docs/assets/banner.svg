@@ -1,35 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">webOS-processMGR</title><desc id="desc">Illustrated virtual browser desktop with a dual-mode process monitor, resource traces, file windows and taskbar.</desc>
-<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" fill="none" stroke="#23475b" stroke-width=".6"/></pattern></defs>
-<rect width="1200" height="300" rx="15" fill="#0b2335"/>
-<rect x="16" y="16" width="1168" height="268" rx="12" fill="#14394a" stroke="#527187"/>
-<rect x="16" y="16" width="1168" height="27" rx="12" fill="#0e2938"/>
-<circle cx="35" cy="29" r="4" fill="#f47e80"/><circle cx="50" cy="29" r="4" fill="#f5c76a"/><circle cx="65" cy="29" r="4" fill="#6ce2b1"/>
-<text x="600" y="35" text-anchor="middle" font-family="monospace" fill="#a0bac8" font-size="13">localhost / desktop</text>
-<rect x="17" y="43" width="1166" height="213" fill="url(#grid)"/>
-<path d="M0 244 230 60 425 250Z" fill="#225165" opacity=".5"/>
-<text x="49" y="104" font-family="sans-serif" font-weight="700" font-size="48" fill="#fff">webOS-processMGR</text>
-<text x="51" y="138" font-family="sans-serif" font-size="22" fill="#b0eae5">A virtual desktop with live process control.</text>
-<g transform="translate(49 170)" font-family="sans-serif" fill="#e1f7fa" font-size="16">
-<rect x="0" y="0" width="39" height="36" rx="6" fill="#68cbe9"/><path d="M7 7H32V28H7Z M10 20 15 14 20 23 29 9" stroke="#103749" fill="none" stroke-width="2.5"/><text x="50" y="23">Task Manager</text>
-<path d="M0 61V43H13L18 47H39V70H0Z" fill="#ffc477"/><text x="50" y="63">File System</text>
+<title id="title">webOS-processMGR</title><desc id="desc">A luminous virtual desktop window hovers over a flowing blue process-monitor waveform.</desc>
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f0f1a"/><stop offset="1" stop-color="#16213e"/></linearGradient>
+<linearGradient id="glass" x2=".8" y2="1"><stop stop-color="#3365a2" stop-opacity=".8"/><stop offset=".6" stop-color="#172c57" stop-opacity=".8"/><stop offset="1" stop-color="#0d203a"/></linearGradient>
+<linearGradient id="silk" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#285ed9"/><stop offset=".48" stop-color="#4facfe"/><stop offset="1" stop-color="#00f2fe"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#297ac9" stop-opacity=".6"/><stop offset="1" stop-color="#297ac9" stop-opacity="0"/></radialGradient>
+<clipPath id="edge"><rect width="1200" height="300" rx="18"/></clipPath>
+</defs><g clip-path="url(#edge)"><rect width="1200" height="300" fill="url(#wall)"/>
+<ellipse cx="911" cy="159" rx="363" ry="210" fill="url(#halo)"/>
+<path d="M643 290C726 178 764 245 827 179S979 137 1050 42 1145 82 1200 24V300H643Z" fill="#214277" opacity=".6"/>
+<path d="M651 290C747 129 798 280 877 171S1026 90 1077 27 1157 55 1217-7" fill="none" stroke="#5ea6ff" stroke-opacity=".23" stroke-width="35"/>
+<g transform="translate(810 24) rotate(8 150 125)">
+<rect x="7" y="12" width="304" height="232" rx="18" fill="#060c19" opacity=".75"/>
+<rect width="304" height="232" rx="18" fill="url(#glass)" stroke="#7dcaff" stroke-width="2.5"/>
+<path d="M0 35H304" stroke="#8bcbf4" stroke-opacity=".6"/>
+<circle cx="19" cy="18" r="4.5" fill="#83d7ff"/><circle cx="33" cy="18" r="4.5" fill="#58a1dd"/><circle cx="47" cy="18" r="4.5" fill="#487cbb"/>
+<path d="M19 193C44 174 65 192 83 172S107 102 132 158 169 187 190 132 219 177 239 99 268 155 285 76" fill="none" stroke="#00f2fe" stroke-width="17" stroke-opacity=".11" stroke-linejoin="round"/>
+<path d="M19 193C44 174 65 192 83 172S107 102 132 158 169 187 190 132 219 177 239 99 268 155 285 76" fill="none" stroke="url(#silk)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M19 193V212H285V76C268 155 239 99 219 177S190 132 169 187 132 158 107 102 83 172 65 192 44 174 19 193Z" fill="#4facfe" opacity=".1"/>
+<path d="M19 72H285M19 111H285M19 150H285M19 189H285" stroke="#a8c8e8" stroke-opacity=".12"/>
+<circle cx="239" cy="99" r="6" fill="#baf9ff"/>
 </g>
-<g transform="translate(686 59)" font-family="sans-serif">
-<rect x="15" y="8" width="453" height="190" rx="10" fill="#071e28" opacity=".7"/>
-<rect width="453" height="190" rx="10" fill="#102a37" stroke="#6da6c0"/>
-<path d="M0 28H453" stroke="#547586"/>
-<text x="16" y="20" font-size="15" fill="#fff">Task Manager</text>
-<text x="418" y="20" font-size="15" fill="#b4d8e5">− □</text>
-<rect x="16" y="42" width="88" height="22" rx="4" fill="#2b6176"/><text x="26" y="58" fill="#c5ffff" font-size="13">Virtual OS</text><text x="118" y="58" fill="#a3c4d4" font-size="13">Host system</text>
-<text x="16" y="88" font-size="13" fill="#a3c4d4">Process</text><text x="158" y="88" font-size="13" fill="#a3c4d4">CPU</text><text x="233" y="88" font-size="13" fill="#a3c4d4">Memory</text>
-<path d="M16 95H294M16 122H294M16 150H294" stroke="#335062"/>
-<g fill="#e4f5f6" font-size="15"><text x="16" y="114">Desktop</text><text x="16" y="141">File manager</text><text x="16" y="169">Terminal</text></g>
-<g fill="#6de2b1"><rect x="158" y="104" width="43" height="10" rx="3"/><rect x="158" y="132" width="27" height="10" rx="3"/><rect x="158" y="159" width="19" height="10" rx="3"/></g>
-<g fill="#70c8ec"><rect x="233" y="104" width="49" height="10" rx="3"/><rect x="233" y="132" width="32" height="10" rx="3"/><rect x="233" y="159" width="21" height="10" rx="3"/></g>
-<text x="310" y="85" fill="#bde0eb" font-size="14">Resources</text>
-<rect x="309" y="95" width="128" height="75" rx="3" fill="#092230"/><path d="M317 152 329 136 342 143 354 109 366 120 378 116 390 154 404 132 423 137" fill="none" stroke="#6de2b1" stroke-width="3"/><path d="M317 161 329 156 342 157 366 142 390 148 423 120" fill="none" stroke="#70c8ec" stroke-width="2"/>
-</g>
-<rect x="17" y="256" width="1166" height="27" rx="7" fill="#071e28"/>
-<g fill="#75d5ed"><rect x="31" y="263" width="7" height="7"/><rect x="40" y="263" width="7" height="7"/><rect x="31" y="272" width="7" height="7"/><rect x="40" y="272" width="7" height="7"/></g>
-<text x="66" y="275" fill="#b0cbd7" font-size="13" font-family="sans-serif">Desktop</text><text x="1155" y="275" text-anchor="end" font-family="sans-serif" fill="#b0cbd7" font-size="13">Virtual environment · Illustration</text>
-</svg>
+<path d="M676 281C750 229 808 250 868 226S966 218 1040 156 1152 186 1204 110" fill="none" stroke="#45bbff" stroke-width="2" stroke-opacity=".4"/>
+<text x="56" y="132" font-family="Arial,Helvetica,sans-serif" font-size="70" font-weight="bold" letter-spacing="-2.7" fill="#f3f8ff">webOS-</text>
+<text x="56" y="204" font-family="Arial,Helvetica,sans-serif" font-size="70" font-weight="bold" letter-spacing="-2.7" fill="#f3f8ff">process<tspan fill="#79d5ff">MGR</tspan></text>
+<text x="62" y="245" font-family="sans-serif" font-size="25" fill="#bfddf5">A desktop alive in your browser.</text></g></svg>
