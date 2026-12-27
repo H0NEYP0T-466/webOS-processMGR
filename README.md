@@ -1,4 +1,6 @@
-<h1 align="center">webOS-processMGR</h1>
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="webOS-processMGR — Virtual desktop • Process monitoring">
+</h1>
 
 <p align="center">
 
