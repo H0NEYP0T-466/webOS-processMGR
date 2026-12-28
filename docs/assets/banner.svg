@@ -1,27 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">webOS-processMGR</title><desc id="desc">A luminous virtual desktop window hovers over a flowing blue process-monitor waveform.</desc>
-<defs>
-<linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f0f1a"/><stop offset="1" stop-color="#16213e"/></linearGradient>
-<linearGradient id="glass" x2=".8" y2="1"><stop stop-color="#3365a2" stop-opacity=".8"/><stop offset=".6" stop-color="#172c57" stop-opacity=".8"/><stop offset="1" stop-color="#0d203a"/></linearGradient>
-<linearGradient id="silk" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#285ed9"/><stop offset=".48" stop-color="#4facfe"/><stop offset="1" stop-color="#00f2fe"/></linearGradient>
-<radialGradient id="halo"><stop stop-color="#297ac9" stop-opacity=".6"/><stop offset="1" stop-color="#297ac9" stop-opacity="0"/></radialGradient>
-<clipPath id="edge"><rect width="1200" height="300" rx="18"/></clipPath>
-</defs><g clip-path="url(#edge)"><rect width="1200" height="300" fill="url(#wall)"/>
-<ellipse cx="911" cy="159" rx="363" ry="210" fill="url(#halo)"/>
-<path d="M643 290C726 178 764 245 827 179S979 137 1050 42 1145 82 1200 24V300H643Z" fill="#214277" opacity=".6"/>
-<path d="M651 290C747 129 798 280 877 171S1026 90 1077 27 1157 55 1217-7" fill="none" stroke="#5ea6ff" stroke-opacity=".23" stroke-width="35"/>
-<g transform="translate(810 24) rotate(8 150 125)">
-<rect x="7" y="12" width="304" height="232" rx="18" fill="#060c19" opacity=".75"/>
-<rect width="304" height="232" rx="18" fill="url(#glass)" stroke="#7dcaff" stroke-width="2.5"/>
-<path d="M0 35H304" stroke="#8bcbf4" stroke-opacity=".6"/>
-<circle cx="19" cy="18" r="4.5" fill="#83d7ff"/><circle cx="33" cy="18" r="4.5" fill="#58a1dd"/><circle cx="47" cy="18" r="4.5" fill="#487cbb"/>
-<path d="M19 193C44 174 65 192 83 172S107 102 132 158 169 187 190 132 219 177 239 99 268 155 285 76" fill="none" stroke="#00f2fe" stroke-width="17" stroke-opacity=".11" stroke-linejoin="round"/>
-<path d="M19 193C44 174 65 192 83 172S107 102 132 158 169 187 190 132 219 177 239 99 268 155 285 76" fill="none" stroke="url(#silk)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M19 193V212H285V76C268 155 239 99 219 177S190 132 169 187 132 158 107 102 83 172 65 192 44 174 19 193Z" fill="#4facfe" opacity=".1"/>
-<path d="M19 72H285M19 111H285M19 150H285M19 189H285" stroke="#a8c8e8" stroke-opacity=".12"/>
-<circle cx="239" cy="99" r="6" fill="#baf9ff"/>
-</g>
-<path d="M676 281C750 229 808 250 868 226S966 218 1040 156 1152 186 1204 110" fill="none" stroke="#45bbff" stroke-width="2" stroke-opacity=".4"/>
-<text x="56" y="132" font-family="Arial,Helvetica,sans-serif" font-size="70" font-weight="bold" letter-spacing="-2.7" fill="#f3f8ff">webOS-</text>
-<text x="56" y="204" font-family="Arial,Helvetica,sans-serif" font-size="70" font-weight="bold" letter-spacing="-2.7" fill="#f3f8ff">process<tspan fill="#79d5ff">MGR</tspan></text>
-<text x="62" y="245" font-family="sans-serif" font-size="25" fill="#bfddf5">A desktop alive in your browser.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>webOS-processMGR</title><desc>Overlapping host and virtual desktop windows display sample CPU and memory activity.</desc>
+<path fill="#132039" d="M0 0h1200v300H0z"/>
+<g font-family="Arial,sans-serif" fill="#eef5ff">
+<text x="38" y="143" font-size="65" font-weight="bold" letter-spacing="-3">webOS-processMGR</text>
+<text x="43" y="202" font-size="30" fill="#a6cbff">Virtual desktop and host monitoring</text>
+<rect x="703" y="27" width="322" height="177" rx="12" fill="#253958" stroke="#7baaff" stroke-width="3"/>
+<text x="724" y="66" font-size="26">Host CPU</text>
+<path stroke="#89c1ff" stroke-width="6" fill="none" d="M722 163l28-12 17 7 22-65 20 46 23-24 36 15 30-46 31 18 27-13 48 14"/>
+<rect x="845" y="116" width="310" height="155" rx="12" fill="#113b40" stroke="#71edc8" stroke-width="3"/>
+<text x="869" y="155" font-size="26">Virtual memory</text>
+<path stroke="#71edc8" stroke-width="6" fill="none" d="M865 240h39v-17h32v-14h52v-25h26v26h58v-12h61"/>
+</g></svg>
